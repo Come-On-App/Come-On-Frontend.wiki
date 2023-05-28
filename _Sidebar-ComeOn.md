@@ -3,7 +3,7 @@
 <details>
 <summary> 개발로그</summary>
 <div markdown="1">
-- [[2023-01-02 스크럼|Link Text]]
+- [[2023-01-02 스크럼|[Link Text](https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC)]]
 - [[2023-01-06 스크럼|Link Text]].
 [[2023-01-10 스크럼 |Link Text]].
 [[2023-01-16 스크럼 |Link Text]].
