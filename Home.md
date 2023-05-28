@@ -4,8 +4,7 @@
 
 ## 📝 스크럼일지
 
-<details>
-<summary> 개발로그</summary>
+
 <ul>
 <li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-01-02 스크럼</a></li>
 <li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-06-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-01-06 스크럼</a></li>
@@ -26,35 +25,55 @@
 <li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-04-26-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-04-26 스크럼</a></li>
 </ul>
 </details>
-<details>
- <summary>배포일지</summary>
+
+## 배포일지
 <ul>
 <li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/%EC%8A%A4%ED%86%A0%EC%96%B4-1%EC%B0%A8-%EB%A6%AC%EC%A0%9D-(iOS)">스토어 1차 리젝 (iOS)</a></li>
 <li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/%EC%8A%A4%ED%86%A0%EC%96%B4-1%EC%B0%A8-%EB%A6%AC%EC%A0%9D-(Android)">스토어 1차 리젝 (Android)</a></li>
 </ul>
-</details>
+
 
 ## 🎠 기능확장 아이디어
-<details>
- <summary>아이디어</summary>
+
+
 <ul>
 <li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/%EA%B8%B0%EB%8A%A5-%ED%99%95%EC%9E%A5-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EC%A0%95%EB%A6%AC">1차 아이디어 토론</a></li>
-
 </ul>
-</details>
+
 
 ## 🐾 Contributor
 
+
+<br>
 <table>
+<thead>
+    <th style="text-align:center" colspan="2">
+    FrontEnd
+    </th>
+    <th style="text-align:center">
+    BackEnd
+    </th>
+</thead>
 <tr>
 <td>
-Contributor
+<img src="https://github.com/Come-On-App/Come-On-Frontend/assets/28006318/130d3ce6-4bd9-4471-a754-db3c80a9ae93" width="100",height="100">
 </td>
+<td>
+<img src="https://github.com/Come-On-App/Come-On-Frontend/assets/28006318/b62e2f9a-a36d-4de0-9a28-cd6152432797" width="100",height="100">
+</td>
+<td>
+<img src="https://github.com/Come-On-App/Come-On-Frontend/assets/28006318/9ac4e4b5-e046-4907-8eb9-78dd312f7ee6" width="100", height="100">
+</td>
+</tr>
+<tr align="center">
 <td>
 <a href="https://github.com/bananana0118">YeaJeong</a>
 </td>
 <td>
 <a href="https://github.com/jeongbaebang">jeongbaebang</a>
 </td>
+<td>
+<a href="https://github.com/hi0yoo">hi0yoo</a>
+</td>
 </tr>
-<table>
+</table>
