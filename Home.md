@@ -41,6 +41,7 @@
 <li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/%EA%B8%B0%EB%8A%A5-%ED%99%95%EC%9E%A5-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EC%A0%95%EB%A6%AC">1차 아이디어 토론</a></li>
 
 </ul>
+</details>
 
 ## 🐾 Contributor
 
