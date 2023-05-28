@@ -1,37 +1,44 @@
-## 🔥프론트엔드 컨벤션
+## 🔥 프론트엔드 컨벤션
 
 <a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98">프론트엔드 컨벤션</a>
 
-## 📝스크럼일지
+## 📝 스크럼일지
 
 <details>
 <summary> 개발로그</summary>
 <ul>
 <li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-01-02 스크럼</a></li>
-<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-01-06 스크럼</a></li>
-<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-01-10 스크럼 </a></li>
-<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-01-16 스크럼</a></li>
-<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-01-23 스크럼</a></li>
-<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-01-27 스크럼</a></li>
-<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-02-03 스크럼</a></li>
-<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-02-06 스크럼</a></li>
-<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-02-13 스크럼</a></li>
-<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-02-22 스크럼</a></li>
-<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-03-02 스크럼</a></li>
-<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-03-17 스크럼</a></li>
-<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-03-21 스크럼</a></li>
-<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-03-24 스크럼</a></li>
-<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-03-28 스크럼</a></li>
-<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-04-21 스크럼</a></li>
-<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-04-26 스크럼</a></li>
+<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-06-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-01-06 스크럼</a></li>
+<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-10-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-01-10 스크럼 </a></li>
+<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-16-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-01-16 스크럼</a></li>
+<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-23-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-01-23 스크럼</a></li>
+<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-01-27-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-01-27 스크럼</a></li>
+<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-02-03-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-02-03 스크럼</a></li>
+<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-02-06-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-02-06 스크럼</a></li>
+<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-02-13-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-02-13 스크럼</a></li>
+<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-02-22-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-02-22 스크럼</a></li>
+<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-03-02-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-03-02 스크럼</a></li>
+<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-03-17-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-03-17 스크럼</a></li>
+<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-03-21-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-03-21 스크럼</a></li>
+<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-03-24-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-03-24 스크럼</a></li>
+<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-03-28-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-03-28 스크럼</a></li>
+<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-04-21-%EC%8A%A4%ED%81%AC%EB%9F%BC(%EC%9C%A0%EC%A0%80%EB%93%A4%EC%9D%98-%ED%94%BC%EB%93%9C%EB%B0%B1-%ED%86%A0%EB%A1%A0)">2023-04-21 스크럼 (+ 유저 피드백)</a></li>
+<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/2023-04-26-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023-04-26 스크럼</a></li>
 </ul>
 </details>
 <details>
  <summary>배포일지</summary>
 <ul>
+<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/%EC%8A%A4%ED%86%A0%EC%96%B4-1%EC%B0%A8-%EB%A6%AC%EC%A0%9D-(iOS)">스토어 1차 리젝 (iOS)</a></li>
+<li><a href="https://github.com/Come-On-App/Come-On-Frontend/wiki/%EC%8A%A4%ED%86%A0%EC%96%B4-1%EC%B0%A8-%EB%A6%AC%EC%A0%9D-(Android)">스토어 1차 리젝 (Android)</a></li>
+</ul>
+</details>
+
+## 🎠 기능확장 아이디어
+<details>
+ <summary>아이디어</summary>
+<ul>
 <li><a href="">스토어 1차 리젝 (iOS)</a></li>
 <li><a href="">스토어 1차 리젝 (Android)</a></li>
 </ul>
 
-
-</details>
